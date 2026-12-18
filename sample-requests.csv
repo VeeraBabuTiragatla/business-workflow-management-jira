@@ -1,0 +1,7 @@
+scenario_id,summary,category,requester_synthetic,priority,approval_required,approver_role,initial_information,exception_or_control,expected_final_status,expected_path
+HBS-001,Provide shared reporting folder access,Access Request,Employee-A,Medium,No,,Complete,Routine triage and fulfilment,Completed,Received > Under Review > In Progress > Completed
+HBS-002,Purchase approved team headset,Procurement,Employee-B,Medium,Yes,Operations Manager,Complete,Document positive approval decision,Completed,Received > Under Review > Awaiting Approval > In Progress > Completed
+HBS-003,Purchase equipment above spending policy,Procurement,Employee-C,Medium,Yes,Finance Approver,Complete,Document rejection and do not fulfil,Rejected,Received > Under Review > Awaiting Approval > Rejected
+HBS-004,Register a new service supplier,Vendor Onboarding,Employee-D,Low,Yes,Procurement Approver,Incomplete,Missing ABN declaration then supplied and reviewed,Completed,Received > Under Review > On Hold > Under Review > Awaiting Approval > In Progress > Completed
+HBS-005,Resolve urgent month-end reporting access failure,Access Incident,Employee-E,High,No,,Complete,Escalate with visible priority label and reason,Completed,Received > Under Review > In Progress > Completed
+HBS-006,Correct internal dashboard access mapping,Data Services,Employee-F,Medium,No,,Complete,Work blocked pending clarification then resumed,Completed,Received > Under Review > In Progress > On Hold > In Progress > Completed
